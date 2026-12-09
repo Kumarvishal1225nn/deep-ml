@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:45:55.348Z",
+  "generated_at": "2026-12-09T20:46:47.233Z",
   "items": {
     "problem:1101": {
       "kind": "problem",
@@ -195,6 +195,19 @@
       "last_pushed_at": "2026-12-09T20:45:54.392Z",
       "language": "sql",
       "lines": 14
+    },
+    "problem:2334": {
+      "kind": "problem",
+      "id": "2334",
+      "title": "Filter and Tidy Text with LIKE, LOWER and TRIM",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/2334",
+      "path": "problems/2334-filter-and-tidy-text-with-like-lower-and-trim",
+      "first_solved_at": "2026-12-09T20:46:46.169Z",
+      "last_pushed_at": "2026-12-09T20:46:46.169Z",
+      "language": "sql",
+      "lines": 6
     }
   }
 }

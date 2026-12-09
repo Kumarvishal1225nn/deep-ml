@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**15** solved · 15 problems · 0 labs · 0 math · 0 intuition
+**16** solved · 16 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -17,6 +17,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [COUNT(*), COUNT(column) and COALESCE on Missing Values](https://www.deep-ml.com/problems/2219) | easy | 2026-12-09 | [solution](problems/2219-count-count-column-and-coalesce-on-missing-values) |
 | [Create Constrained Tables and Load Them from Staging](https://www.deep-ml.com/problems/2303) | easy | 2026-12-09 | [solution](problems/2303-create-constrained-tables-and-load-them-from-staging) |
 | [Delete Duplicate Emails Keeping One](https://www.deep-ml.com/problems/1112) | easy | 2026-12-09 | [solution](problems/1112-delete-duplicate-emails-keeping-one) |
+| [Filter and Tidy Text with LIKE, LOWER and TRIM](https://www.deep-ml.com/problems/2334) | easy | 2026-12-09 | [solution](problems/2334-filter-and-tidy-text-with-like-lower-and-trim) |
 | [Filter rows with WHERE](https://www.deep-ml.com/problems/1103) | easy | 2026-12-09 | [solution](problems/1103-filter-rows-with-where) |
 | [Filter Rows with WHERE, Then Groups with HAVING](https://www.deep-ml.com/problems/2217) | easy | 2026-12-09 | [solution](problems/2217-filter-rows-with-where-then-groups-with-having) |
 | [Find Duplicate Signups on a Composite Key](https://www.deep-ml.com/problems/2218) | easy | 2026-12-09 | [solution](problems/2218-find-duplicate-signups-on-a-composite-key) |
