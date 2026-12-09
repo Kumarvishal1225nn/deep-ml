@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:41:19.541Z",
+  "generated_at": "2026-12-09T20:44:07.797Z",
   "items": {
     "problem:1101": {
       "kind": "problem",
@@ -169,6 +169,19 @@
       "last_pushed_at": "2026-12-09T20:40:18.671Z",
       "language": "sql",
       "lines": 8
+    },
+    "problem:2303": {
+      "kind": "problem",
+      "id": "2303",
+      "title": "Create Constrained Tables and Load Them from Staging",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/2303",
+      "path": "problems/2303-create-constrained-tables-and-load-them-from-staging",
+      "first_solved_at": "2026-12-09T20:44:05.766Z",
+      "last_pushed_at": "2026-12-09T20:44:05.766Z",
+      "language": "sql",
+      "lines": 59
     }
   }
 }
