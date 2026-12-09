@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:44:07.797Z",
+  "generated_at": "2026-12-09T20:45:55.348Z",
   "items": {
     "problem:1101": {
       "kind": "problem",
@@ -182,6 +182,19 @@
       "last_pushed_at": "2026-12-09T20:44:05.766Z",
       "language": "sql",
       "lines": 59
+    },
+    "problem:2331": {
+      "kind": "problem",
+      "id": "2331",
+      "title": "Label Rows with CASE WHEN",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/2331",
+      "path": "problems/2331-label-rows-with-case-when",
+      "first_solved_at": "2026-12-09T20:45:54.392Z",
+      "last_pushed_at": "2026-12-09T20:45:54.392Z",
+      "language": "sql",
+      "lines": 14
     }
   }
 }
