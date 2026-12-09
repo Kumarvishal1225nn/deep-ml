@@ -1,6 +1,6 @@
 SELECT
     customer_id,
-    COUNT(*) AS completed_orders,
+    COUNT(order_id) AS completed_orders,
     SUM(amount) AS total_spent
 FROM orders
 WHERE status = 'completed'
