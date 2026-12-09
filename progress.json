@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T14:47:22.084Z",
+  "generated_at": "2026-12-09T14:48:11.028Z",
   "items": {
     "problem:1101": {
       "kind": "problem",
@@ -52,6 +52,19 @@
       "last_pushed_at": "2026-12-09T14:47:20.805Z",
       "language": "sql",
       "lines": 5
+    },
+    "problem:1105": {
+      "kind": "problem",
+      "id": "1105",
+      "title": "Remove duplicates with DISTINCT",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/1105",
+      "path": "problems/1105-remove-duplicates-with-distinct",
+      "first_solved_at": "2026-12-09T14:48:10.185Z",
+      "last_pushed_at": "2026-12-09T14:48:10.185Z",
+      "language": "sql",
+      "lines": 4
     }
   }
 }
