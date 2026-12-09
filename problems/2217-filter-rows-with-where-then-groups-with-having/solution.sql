@@ -5,5 +5,5 @@ SELECT
 FROM orders
 WHERE status = 'completed'
 GROUP BY customer_id
-HAVING COUNT(*) >= 2
+HAVING COUNT(order_id) >= 2
    AND SUM(amount) >= 100;
