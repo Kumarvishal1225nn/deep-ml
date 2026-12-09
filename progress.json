@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T14:46:09.273Z",
+  "generated_at": "2026-12-09T14:47:22.084Z",
   "items": {
     "problem:1101": {
       "kind": "problem",
@@ -39,6 +39,19 @@
       "last_pushed_at": "2026-12-09T14:46:08.280Z",
       "language": "sql",
       "lines": 6
+    },
+    "problem:1104": {
+      "kind": "problem",
+      "id": "1104",
+      "title": "Sort results with ORDER BY",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/1104",
+      "path": "problems/1104-sort-results-with-order-by",
+      "first_solved_at": "2026-12-09T14:47:20.805Z",
+      "last_pushed_at": "2026-12-09T14:47:20.805Z",
+      "language": "sql",
+      "lines": 5
     }
   }
 }
