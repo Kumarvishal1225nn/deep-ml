@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:46:47.233Z",
+  "generated_at": "2026-12-09T20:57:16.920Z",
   "items": {
     "problem:1101": {
       "kind": "problem",
@@ -208,6 +208,17 @@
       "last_pushed_at": "2026-12-09T20:46:46.169Z",
       "language": "sql",
       "lines": 6
+    },
+    "math:647": {
+      "kind": "math",
+      "id": "647",
+      "title": "Join Row Counts: Duplicate Keys, Unmatched Rows and NULLs",
+      "difficulty": "medium",
+      "category": "Machine Learning Fundamentals",
+      "url": "https://www.deep-ml.com/math-problems/647",
+      "path": "math/0647-join-row-counts-duplicate-keys-unmatched-rows-and-nulls",
+      "first_solved_at": "2026-12-09T20:57:16.081Z",
+      "last_pushed_at": "2026-12-09T20:57:16.081Z"
     }
   }
 }
