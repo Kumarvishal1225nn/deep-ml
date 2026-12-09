@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:29:24.728Z",
+  "generated_at": "2026-12-09T20:40:19.535Z",
   "items": {
     "problem:1101": {
       "kind": "problem",
@@ -166,7 +166,7 @@
       "url": "https://www.deep-ml.com/problems/2219",
       "path": "problems/2219-count-count-column-and-coalesce-on-missing-values",
       "first_solved_at": "2026-12-09T20:29:23.812Z",
-      "last_pushed_at": "2026-12-09T20:29:23.812Z",
+      "last_pushed_at": "2026-12-09T20:40:18.671Z",
       "language": "sql",
       "lines": 8
     }
