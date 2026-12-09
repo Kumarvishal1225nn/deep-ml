@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T15:48:23.294Z",
+  "generated_at": "2026-12-09T15:50:41.892Z",
   "items": {
     "problem:1101": {
       "kind": "problem",
@@ -101,7 +101,7 @@
       "url": "https://www.deep-ml.com/problems/1108",
       "path": "problems/1108-average-per-group",
       "first_solved_at": "2026-12-09T15:48:22.051Z",
-      "last_pushed_at": "2026-12-09T15:48:22.051Z",
+      "last_pushed_at": "2026-12-09T15:50:41.048Z",
       "language": "sql",
       "lines": 2
     }
