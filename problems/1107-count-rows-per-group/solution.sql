@@ -1,4 +1,6 @@
--- Employees per department
-SELECT department_id, COUNT(*) AS headcount
-FROM employees
+
+
+
+select department_id, COUNT(*) AS number_of_employees 
+from employees
 GROUP BY department_id
